@@ -1,1 +1,105 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+
+  <title>From Data to Decisions — Data Science Workflow</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F20"/>
+      <stop offset="100%" stop-color="#211735"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#93C5FD" stroke-width="0.5" opacity="0.08"/>
+    </pattern>
+
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="420" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="16" fill="url(#grid)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+
+    <text x="600" y="48" fill="#93C5FD" font-size="22" letter-spacing="7">
+      FROM DATA TO DECISIONS
+    </text>
+
+    <text x="600" y="77" fill="#94A3B8" font-size="15">
+      A systematic approach to data-driven problem solving
+    </text>
+
+    <!-- Stage 01 -->
+    <rect x="25" y="110" width="210" height="165" rx="12" fill="#172135" stroke="#38BDF8" stroke-opacity="0.7"/>
+
+    <text x="130" y="141" fill="#38BDF8" font-size="17" letter-spacing="3">01</text>
+    <text x="130" y="181" fill="#F8FAFC" font-size="26" font-weight="600">Discover</text>
+    <text x="130" y="214" fill="#94A3B8" font-size="15">Problem Definition</text>
+    <text x="130" y="240" fill="#7DD3FC" font-size="13">Questions · Objectives</text>
+
+    <!-- Stage 02 -->
+    <rect x="260" y="110" width="210" height="165" rx="12" fill="#172135" stroke="#60A5FA" stroke-opacity="0.7"/>
+
+    <text x="365" y="141" fill="#60A5FA" font-size="17" letter-spacing="3">02</text>
+    <text x="365" y="181" fill="#F8FAFC" font-size="26" font-weight="600">Prepare</text>
+    <text x="365" y="214" fill="#94A3B8" font-size="15">Data Understanding</text>
+    <text x="365" y="240" fill="#93C5FD" font-size="13">Cleaning · EDA · Features</text>
+
+    <!-- Stage 03 -->
+    <rect x="495" y="110" width="210" height="165" rx="12" fill="#172135" stroke="#818CF8" stroke-opacity="0.7"/>
+
+    <text x="600" y="141" fill="#818CF8" font-size="17" letter-spacing="3">03</text>
+    <text x="600" y="181" fill="#F8FAFC" font-size="26" font-weight="600">Model</text>
+    <text x="600" y="214" fill="#94A3B8" font-size="15">Learning &amp; Optimisation</text>
+    <text x="600" y="240" fill="#A5B4FC" font-size="13">Statistics · ML · DL</text>
+
+    <!-- Stage 04 -->
+    <rect x="730" y="110" width="210" height="165" rx="12" fill="#172135" stroke="#A78BFA" stroke-opacity="0.7"/>
+
+    <text x="835" y="141" fill="#A78BFA" font-size="17" letter-spacing="3">04</text>
+    <text x="835" y="181" fill="#F8FAFC" font-size="26" font-weight="600">Evaluate</text>
+    <text x="835" y="214" fill="#94A3B8" font-size="15">Evidence &amp; Validation</text>
+    <text x="835" y="240" fill="#C4B5FD" font-size="13">Metrics · XAI · Reliability</text>
+
+    <!-- Stage 05 -->
+    <rect x="965" y="110" width="210" height="165" rx="12" fill="#172135" stroke="#C084FC" stroke-opacity="0.7"/>
+
+    <text x="1070" y="141" fill="#C084FC" font-size="17" letter-spacing="3">05</text>
+    <text x="1070" y="181" fill="#F8FAFC" font-size="26" font-weight="600">Deliver</text>
+    <text x="1070" y="214" fill="#94A3B8" font-size="15">Practical Solutions</text>
+    <text x="1070" y="240" fill="#D8B4FE" font-size="13">APIs · Insights · Apps</text>
+
+    <!-- Workflow connections -->
+    <g fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrow)">
+      <path d="M237 192H255"/>
+      <path d="M472 192H490"/>
+      <path d="M707 192H725"/>
+      <path d="M942 192H960"/>
+    </g>
+
+    <!-- Continuous improvement loop -->
+    <path d="M1070 277V325H130V280"
+          fill="none"
+          stroke="#818CF8"
+          stroke-width="1.5"
+          stroke-dasharray="6 6"
+          marker-end="url(#arrow)"/>
+
+    <rect x="410" y="310" width="380" height="30" rx="6" fill="#141A30"/>
+
+    <text x="600" y="330" fill="#A5B4FC" font-size="15">
+      Feedback &amp; Continuous Improvement
+    </text>
+
+    <text x="600" y="390" fill="#94A3B8" font-size="14" letter-spacing="5">
+      EVIDENCE · EXPERIMENTATION · IMPACT
+    </text>
+
+  </g>
+
+  <rect x="1" y="1" width="1198" height="418" rx="15" fill="none" stroke="#818CF8" stroke-opacity="0.25"/>
+
+</svg>
+
