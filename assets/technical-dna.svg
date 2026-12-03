@@ -1,1 +1,93 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580">
+
+  <title>Technical DNA — Data Science</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F20"/>
+      <stop offset="100%" stop-color="#211735"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#93C5FD" stroke-width="0.5" opacity="0.08"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="580" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="580" rx="16" fill="url(#grid)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+
+    <text x="600" y="48" fill="#93C5FD" font-size="20" letter-spacing="7">
+      TECHNICAL DNA
+    </text>
+
+    <!-- Connections -->
+    <g fill="none" stroke="url(#accent)" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.55">
+      <path d="M600 290 L215 150"/>
+      <path d="M600 290 L600 150"/>
+      <path d="M600 290 L985 150"/>
+      <path d="M600 290 L215 450"/>
+      <path d="M600 290 L600 450"/>
+      <path d="M600 290 L985 450"/>
+    </g>
+
+    <!-- Data Analytics -->
+    <rect x="45" y="100" width="340" height="100" rx="12" fill="#172135" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="215" y="137" fill="#F8FAFC" font-size="23" font-weight="600">Data Analytics</text>
+    <text x="215" y="164" fill="#94A3B8" font-size="16">Statistics · Visualisation</text>
+    <text x="215" y="185" fill="#7DD3FC" font-size="13">Python · R · SQL</text>
+
+    <!-- Machine Learning -->
+    <rect x="430" y="100" width="340" height="100" rx="12" fill="#172135" stroke="#818CF8" stroke-opacity="0.6"/>
+    <text x="600" y="137" fill="#F8FAFC" font-size="23" font-weight="600">Machine Learning</text>
+    <text x="600" y="164" fill="#94A3B8" font-size="16">Predictive Modelling</text>
+    <text x="600" y="185" fill="#A5B4FC" font-size="13">Scikit-learn · SHAP</text>
+
+    <!-- Deep Learning -->
+    <rect x="815" y="100" width="340" height="100" rx="12" fill="#172135" stroke="#C084FC" stroke-opacity="0.6"/>
+    <text x="985" y="137" fill="#F8FAFC" font-size="23" font-weight="600">Deep Learning</text>
+    <text x="985" y="164" fill="#94A3B8" font-size="16">Neural Networks · CNNs</text>
+    <text x="985" y="185" fill="#D8B4FE" font-size="13">TensorFlow · Keras</text>
+
+    <!-- NLP -->
+    <rect x="45" y="400" width="340" height="100" rx="12" fill="#172135" stroke="#38BDF8" stroke-opacity="0.6"/>
+    <text x="215" y="437" fill="#F8FAFC" font-size="21" font-weight="600">Natural Language Processing</text>
+    <text x="215" y="464" fill="#94A3B8" font-size="16">Text Classification · Transformers</text>
+    <text x="215" y="485" fill="#7DD3FC" font-size="13">Sentiment Analysis · Embeddings</text>
+
+    <!-- Generative AI -->
+    <rect x="430" y="400" width="340" height="100" rx="12" fill="#172135" stroke="#818CF8" stroke-opacity="0.6"/>
+    <text x="600" y="437" fill="#F8FAFC" font-size="23" font-weight="600">Generative AI</text>
+    <text x="600" y="464" fill="#94A3B8" font-size="16">LLMs · RAG · AI Agents</text>
+    <text x="600" y="485" fill="#A5B4FC" font-size="13">LangChain · Ollama · ChromaDB</text>
+
+    <!-- Software Development -->
+    <rect x="815" y="400" width="340" height="100" rx="12" fill="#172135" stroke="#C084FC" stroke-opacity="0.6"/>
+    <text x="985" y="437" fill="#F8FAFC" font-size="23" font-weight="600">Software Development</text>
+    <text x="985" y="464" fill="#94A3B8" font-size="16">Full-Stack · REST APIs</text>
+    <text x="985" y="485" fill="#D8B4FE" font-size="13">React · Node.js · MongoDB</text>
+
+    <!-- Central identity -->
+    <circle cx="600" cy="295" r="88" fill="#111C35" stroke="url(#accent)" stroke-width="2"/>
+    <circle cx="600" cy="295" r="77" fill="none" stroke="#818CF8" stroke-dasharray="4 6" opacity="0.6"/>
+
+    <text x="600" y="287" fill="#F8FAFC" font-size="29" font-weight="700">DATA</text>
+    <text x="600" y="321" fill="url(#accent)" font-size="29" font-weight="700">SCIENCE</text>
+
+    <text x="600" y="551" fill="#94A3B8" font-size="14" letter-spacing="5">
+      ANALYSE · MODEL · EVALUATE · BUILD
+    </text>
+
+  </g>
+
+  <rect x="1" y="1" width="1198" height="578" rx="15" fill="none" stroke="#818CF8" stroke-opacity="0.25"/>
+
+</svg>
+
