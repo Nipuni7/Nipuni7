@@ -1,0 +1,135 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="395"
+     viewBox="0 0 1200 395">
+
+  <title>Academic Journey — Data Science</title>
+
+  <defs>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <linearGradient id="bg" x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#171B30"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1"
+        width="1198" height="393"
+        rx="18"
+        fill="url(#bg)"
+        stroke="#334155"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+
+    <text x="48" y="48"
+          font-size="16"
+          letter-spacing="6"
+          fill="#94A3B8">
+      EDUCATION / ACADEMIC JOURNEY
+    </text>
+
+    <path d="M48 72H1152"
+          stroke="#334155"
+          stroke-width="1"/>
+
+    <!-- Custom graduation emblem -->
+
+    <g transform="translate(158 194)">
+
+      <circle r="85"
+              fill="#182337"
+              stroke="#334155"/>
+
+      <circle r="73"
+              fill="none"
+              stroke="url(#accent)"
+              stroke-width="2.5"
+              stroke-dasharray="158 19 63 19"/>
+
+      <g fill="none"
+         stroke="#A5B4FC"
+         stroke-width="3"
+         stroke-linejoin="round"
+         stroke-linecap="round">
+
+        <path d="M-50 -14L0 -40L50 -14L0 12Z"/>
+
+        <path d="M-32 -3V25Q0 47 32 25V-3"/>
+
+        <path d="M50 -14V27"/>
+
+      </g>
+
+      <circle cx="50" cy="30"
+              r="5"
+              fill="#38BDF8"/>
+
+    </g>
+
+    <!-- Academic identity -->
+
+    <text x="292" y="130"
+          font-size="19"
+          letter-spacing="4"
+          fill="#7DD3FC">
+      BACHELOR OF SCIENCE WITH HONOURS
+    </text>
+
+    <text x="292" y="186"
+          font-size="54"
+          font-weight="700"
+          fill="#F8FAFC">
+      Data Science
+    </text>
+
+    <text x="292" y="231"
+          font-size="27"
+          font-weight="500"
+          fill="#CBD5E1">
+      University of Plymouth, UK
+    </text>
+
+    <text x="292" y="268"
+          font-size="22"
+          fill="#94A3B8">
+      NSBM Green University, Sri Lanka
+    </text>
+
+    <!-- Academic status -->
+
+    <rect x="292" y="294"
+          width="290" height="42"
+          rx="21"
+          fill="#818CF8"
+          fill-opacity="0.12"
+          stroke="#818CF8"
+          stroke-opacity="0.5"/>
+
+    <circle cx="316" cy="315"
+            r="5"
+            fill="#A5B4FC"/>
+
+    <text x="334" y="321"
+          font-size="18"
+          fill="#C7D2FE">
+      Final-Year Undergraduate
+    </text>
+
+    <!-- Footer -->
+
+    <text x="1152" y="371"
+          text-anchor="end"
+          font-size="14"
+          letter-spacing="3"
+          fill="#94A3B8">
+      LEARNING WITH PURPOSE
+    </text>
+
+  </g>
+
+</svg>
