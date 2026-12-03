@@ -1,77 +1,336 @@
-# 🌌 NIPUNI THEEKSHANA
-### ⚙️ Intelligent Systems Developer · Data Science Practitioner · Full-Stack Engineer
 
----
+<!-- PERSONAL BRANDING -->
 
-<!-- GITHUB NATIVE BUTTONS (WILL NEVER BREAK) -->
 <p align="center">
-  <a href="https://linkedin.com" target="_blank"><b>🌐 [ LinkedIn Profile ]</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:theenipuni55@gmail.com"><b>📧 [ Email Direct ]</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <b>📍 colombo, Sri Lanka</b>
+  <img src="./assets/profile-header.svg" width="100%" alt="Nipuni Theekshana | Data Science"/>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nipuni-theekshana-647753315"><b>LinkedIn</b></a>
+  &nbsp; ◆ &nbsp;
+  <a href="mailto:theenipuni55@gmail.com"><b>Email</b></a>
+  &nbsp; ◆ &nbsp;
+  <a href="https://github.com/Nipuni7?tab=repositories"><b>Explore Portfolio</b></a>
+  &nbsp; ◆ &nbsp;
+  Sri Lanka
 </p>
 
 ---
 
-## 🚀 Advanced Tech Stack & Tooling
+## 01 / The Person Behind the Data
 
-> [!NOTE]
-> ### 📊 Core System Processing Flow
-> **`Data Engineering ──> Predictive Modeling (ML) ──> Robust API Endpoints ──> Reactive UX`**
+### Understanding data. Exploring intelligence. Building solutions.
 
-*   **🧠 Data Science & AI:** `Python` · `R` · `Pandas` · `NumPy` · `Scikit-Learn` · `SHAP (XAI)` · `SciPy`
-*   **🎨 Interfaces & Backend:** `JavaScript (ES6+)` · `React 18` · `Node.js` · `Express.js` · `Tailwind CSS`
-*   **🌐 DevOps & Data:** `MongoDB` · `SQL Infrastructure` · `Git` · `GitHub Actions` · `Docker` · `AWS`
+I am a final-year **BSc (Hons) Data Science undergraduate** at NSBM Green University, pursuing a degree awarded by the University of Plymouth, UK.
 
----
+My interests lie at the intersection of statistics, machine learning, artificial intelligence and software development. I enjoy exploring how data can reveal meaningful patterns, support better decisions and contribute to practical intelligent applications.
 
-## ⚡ Executive Engineering Summary
+Through academic projects and independent learning, I am developing experience across the data science lifecycle, from exploratory analysis and predictive modelling to model evaluation and application development.
 
-I am a driven **Data Science Undergraduate (BSc Hons)** focused on bridging the gap between heavy statistics and production software engineering. Instead of isolating model building to local scripts, I design and orchestrate the full processing lifecycle: engineering state stores, configuring automated optimization setups, launching REST endpoints, and painting responsive frontend structures.
-
----
-
-## 🏗️ Architectural Flow Matrix
-
-```text
-  ┌───────────────┐      ┌───────────────────────┐      ┌────────────────────┐      ┌──────────────┐
-  │  [Raw Data]   │ ───> │ [Data Science Models] │ ───> │ [Secure API Layer] │ ───> │ [UX Context] │
-  │ Pandas/Scikit │      │  SARIMA / CLV / SHAP  │      │ Node.js / Express  │      │ React / CSS  │
-  └───────────────┘      └───────────────────────┘      └────────────────────┘      └──────────────┘
+```json
+{
+  "name": "Nipuni Theekshana",
+  "discipline": "Data Science",
+  "degree": "BSc (Hons) Data Science",
+  "university": "University of Plymouth, UK",
+  "institution": "NSBM Green University",
+  "academic_stage": "Final Year",
+  "interests": [
+    "Data Analytics",
+    "Machine Learning",
+    "Deep Learning",
+    "Natural Language Processing",
+    "Generative AI",
+    "Intelligent Applications"
+  ],
+  "location": "Sri Lanka",
+  "availability": "Open to internship opportunities"
+}
 ```
 
-*   **Production Implementation:** Moving standalone algorithms out of research sandboxes into modular, decoupled service layers.
-*   **Explainable Analytics (XAI):** Utilizing game-theoretic approaches (`SHAP`) to interpret machine logic, translating raw statistics into customer tier directives.
-*   **Decoupled Engineering:** Orchestrating API routes that bind mathematical models back into live, state-retaining software applications.
+---
+
+## 02 / Technical DNA
+
+<p align="center">
+  <img src="./assets/technical-dna.svg" width="100%" alt="Data Science technical ecosystem"/>
+</p>
 
 ---
 
-## 💎 Selected Portfolio Deployments
+## 03 / Technology Toolkit
 
-> [!IMPORTANT]
-> ### 1️⃣ StyleSense AI — Luxury Commerce Intelligence Platform
-> A production-ready e-commerce suite bringing advanced machine learning architectures straight into the consumer lifecycle.
-> *   **Generative Guidance:** Google Gemini integration powering an adaptive, conversational virtual concierge.
-> *   **Statistical Operations:** Custom `SARIMA` pipeline for real-time demand modeling and `K-Means Clustering` for customer profiling.
-> *   **Computer Vision Framework:** Advanced feature vector similarity computations maps visual characteristics directly to active items.
-> *   🔗 **Repository Access:** [Explore StyleSense AI Architecture](https://github.com)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> [!TIP]
-> ### 2️⃣ Customer Churn — Explainable Predictive Engine
-> An end-to-end telemetry system optimized to flag user attrition patterns while maintaining deep model transparency metrics.
-> *   **Operational Thresholding:** Shifted categorization bounds to `0.30` to guarantee a high **74.87% recall**, lowering costly false negative predictions.
-> *   **High-Fidelity Interpretability:** Integrated `SHAP` values into standard coefficients, ensuring all business risk targets are completely explainable.
-> *   **Strategic Segmentation:** Developed an automatic action routing matrix mapping high-risk profiles directly to protective retention initiatives.
-> *   🔗 **Repository Access:** [Examine Churn Prediction Pipeline](https://github.com)
+### Data & Statistical Computing
+
+<img src="https://skillicons.dev/icons?i=python,r,mysql" alt="Data science tools"/>
+
+- Python, R and SQL
+- Pandas and NumPy
+- SciPy
+- Exploratory Data Analysis
+- Statistical Analysis
+- Data Visualisation
+
+</td>
+<td width="50%" valign="top">
+
+### Machine Learning & Deep Learning
+
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow" alt="Machine learning frameworks"/>
+
+- Scikit-learn
+- TensorFlow and Keras
+- Classification and Regression
+- Clustering and Forecasting
+- Neural Networks and CNNs
+- Explainable AI (SHAP)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Language & Generative Intelligence
+
+- Natural Language Processing
+- Transformers and LLMs
+- Prompt Engineering
+- Fine-Tuning
+- Retrieval-Augmented Generation
+- Embeddings and Vector Search
+- LangChain, Ollama and ChromaDB
+- AI Agents and n8n
+
+</td>
+<td width="50%" valign="top">
+
+### Software Development
+
+<img src="https://skillicons.dev/icons?i=js,react,nodejs,express,mongodb,tailwind" alt="Software development tools"/>
+
+- JavaScript
+- React and Tailwind CSS
+- Node.js and Express.js
+- MongoDB
+- REST API Development
+- Full-Stack Applications
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+### Development & Experimentation
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" alt="Development environment"/>
+</p>
+
+<p align="center">
+  Git · GitHub · Docker · VS Code · Jupyter Notebook · Google Colab · GitHub Actions
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 
-<div align="center">
-  <sub>Built with architectural precision and 100% native GitHub blocks. © 2026 Nipuni Theekshana</sub>
-</div>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake.svg">
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake.svg">
-</picture>
+## 04 / From Data to Decisions
+
+My approach to data science emphasises understanding the problem, preparing reliable data, comparing suitable methods and evaluating results before developing practical solutions.
+
+<p align="center">
+  <img src="./assets/data-science-workflow.svg" width="100%" alt="Data Science problem-solving lifecycle"/>
+</p>
+
+---
+
+## 05 / Selected Work
+
+A collection of academic and independent projects exploring different areas of data science and intelligent application development.
+
+### 01 — LLM & Generative AI Portfolio
+
+`GENERATIVE AI` · `LLMs` · `AI AGENTS`
+
+A practical portfolio documenting implementations, experiments and observations across machine learning, prompt engineering, fine-tuning, retrieval-augmented generation and AI agents.
+
+**Technical focus**
+
+- Machine learning and sentiment classification
+- Transformer-based language models
+- Fine-tuning and model experimentation
+- Retrieval-Augmented Generation
+- Local LLMs and AI agent workflows
+
+**[Explore repository →](https://github.com/Nipuni7/LLM-Practical-Portfolio)**
+
+---
+
+### 02 — StyleSense AI
+
+`APPLIED AI` · `PREDICTIVE ANALYTICS` · `FULL-STACK`
+
+An AI-powered fashion e-commerce application combining intelligent recommendations, visual search, size prediction and analytical features.
+
+**Technical focus**
+
+- Personalised recommendations
+- Customer segmentation
+- Time-series forecasting
+- Image similarity
+- Generative AI integration
+- Full-stack application development
+
+**[Explore repository →](https://github.com/Nipuni7/stylesense-ai-ecommerce)**
+
+---
+
+### 03 — Sinhala Sentiment Classifier
+
+`MULTILINGUAL NLP` · `TEXT CLASSIFICATION`
+
+An end-to-end sentiment analysis project focused on Sinhala text using machine learning and deep learning techniques.
+
+**Technical focus**
+
+- Sinhala text preprocessing
+- Feature representation
+- Sentiment classification
+- Model evaluation
+- Local-language NLP
+
+**[Explore repository →](https://github.com/Nipuni7/sinhala-sentiment-classifier)**
+
+---
+
+### 04 — Sentiment Analysis NLP
+
+`MACHINE LEARNING` · `TRANSFORMERS`
+
+A comparative sentiment analysis project exploring the progression from traditional text representation techniques to transformer-based language models.
+
+**Technical focus**
+
+- Bag-of-Words
+- Traditional machine learning
+- DistilBERT
+- Text classification
+- Comparative model evaluation
+
+**[Explore repository →](https://github.com/Nipuni7/sentiment-analysis-nlp)**
+
+---
+
+### 05 — Customer Churn Analysis
+
+`PREDICTIVE MODELLING` · `EXPLAINABLE AI`
+
+An end-to-end customer churn analysis project exploring customer behaviour, predictive modelling and model interpretability.
+
+**Technical focus**
+
+- Exploratory data analysis
+- Customer behaviour analysis
+- Classification models
+- Decision threshold analysis
+- Model interpretability with SHAP
+
+**[Explore repository →](https://github.com/Nipuni7/customer-churn-analysis)**
+
+---
+
+## 06 / Areas of Interest
+
+<table>
+<tr>
+<td width="50%">
+
+**Data Science & Analytics**
+
+- Statistical Learning
+- Predictive Analytics
+- Data Visualisation
+- Time-Series Forecasting
+
+</td>
+<td width="50%">
+
+**Artificial Intelligence**
+
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Explainable AI
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+**Language Intelligence**
+
+- Natural Language Processing
+- Multilingual AI
+- Large Language Models
+- Retrieval-Augmented Generation
+
+</td>
+<td width="50%">
+
+**Intelligent Applications**
+
+- AI Agents
+- Workflow Automation
+- Responsible AI
+- Data-Driven Software
+
+</td>
+</tr>
+</table>
+
+---
+
+## 07 / Continuous Development
+
+Learning through experimentation, implementation and continuous improvement.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution activity" src="https://raw.githubusercontent.com/Nipuni7/Nipuni7/output/github-contribution-grid-snake.svg" width="100%"/>
+  </picture>
+</p>
+
+---
+
+## 08 / Beyond the Numbers
+
+I am interested in opportunities to apply my knowledge, learn from experienced professionals and contribute to meaningful projects in Data Science, Machine Learning and Artificial Intelligence.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nipuni-theekshana-647753315"><b>Connect on LinkedIn</b></a>
+  &nbsp; ◆ &nbsp;
+  <a href="mailto:theenipuni55@gmail.com"><b>Get in Touch</b></a>
+</p>
+
+---
+
+<h3 align="center">FROM DATA TO INTELLIGENCE</h3>
+
+<p align="center">
+  <i>Turning curiosity into insights, and insights into meaningful solutions.</i>
+</p>
+
+<p align="center">
+  <sub>NIPUNI THEEKSHANA · DATA SCIENCE · SRI LANKA</sub>
+</p>
