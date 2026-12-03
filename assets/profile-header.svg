@@ -1,1 +1,95 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+
+  <title>Nipuni Theekshana — Data Science</title>
+
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080F20"/>
+      <stop offset="55%" stop-color="#111C35"/>
+      <stop offset="100%" stop-color="#241735"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#93C5FD" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="1.2" opacity="0.22">
+    <path d="M0 230 C220 30 420 350 680 180 S1000 30 1200 150"/>
+    <path d="M0 245 C220 45 420 365 680 195 S1000 45 1200 165"/>
+    <path d="M0 260 C220 60 420 380 680 210 S1000 60 1200 180"/>
+    <path d="M0 275 C220 75 420 395 680 225 S1000 75 1200 195"/>
+    <path d="M0 290 C220 90 420 410 680 240 S1000 90 1200 210"/>
+    <path d="M0 305 C220 105 420 425 680 255 S1000 105 1200 225"/>
+  </g>
+
+  <g stroke="#60A5FA" stroke-width="1" opacity="0.4">
+    <path d="M45 85 L105 45 L165 105 L80 155 L45 85 M105 45 L80 155 M165 105 L205 55" fill="none"/>
+    <g fill="#93C5FD">
+      <circle cx="45" cy="85" r="3"/>
+      <circle cx="105" cy="45" r="4"/>
+      <circle cx="165" cy="105" r="3"/>
+      <circle cx="80" cy="155" r="4"/>
+      <circle cx="205" cy="55" r="2"/>
+    </g>
+  </g>
+
+  <g stroke="#A78BFA" stroke-width="1" opacity="0.4">
+    <path d="M1000 55 L1090 40 L1155 95 L1100 165 L1035 120 L1000 55 M1090 40 L1035 120 M1155 95 L1035 120" fill="none"/>
+    <g fill="#C4B5FD">
+      <circle cx="1000" cy="55" r="3"/>
+      <circle cx="1090" cy="40" r="4"/>
+      <circle cx="1155" cy="95" r="3"/>
+      <circle cx="1100" cy="165" r="3"/>
+      <circle cx="1035" cy="120" r="3"/>
+    </g>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+
+    <text x="600" y="45" fill="#93C5FD" font-size="13" letter-spacing="6">
+      DATA · DISCOVERY · INTELLIGENCE
+    </text>
+
+    <text x="600" y="113" fill="#F8FAFC" font-size="52" font-weight="700" letter-spacing="2">
+      NIPUNI THEEKSHANA
+    </text>
+
+    <text x="600" y="165" fill="url(#accent)" font-size="32" font-weight="600" letter-spacing="10">
+      DATA SCIENCE
+    </text>
+
+    <rect x="480" y="186" width="240" height="2" rx="1" fill="url(#accent)"/>
+
+    <text x="600" y="220" fill="#CBD5E1" font-size="18">
+      Machine Learning · Artificial Intelligence · Software Development
+    </text>
+
+    <text x="600" y="256" fill="#94A3B8" font-size="15">
+      BSc (Hons) Data Science | University of Plymouth
+    </text>
+
+    <text x="600" y="279" fill="#94A3B8" font-size="13">
+      NSBM Green University · Sri Lanka
+    </text>
+
+    <text x="600" y="317" fill="#C4B5FD" font-size="13" letter-spacing="5">
+      FROM DATA TO INTELLIGENCE
+    </text>
+
+  </g>
+
+  <rect x="1" y="1" width="1198" height="338" rx="15" fill="none" stroke="#818CF8" stroke-opacity="0.25"/>
+
+</svg>
+
