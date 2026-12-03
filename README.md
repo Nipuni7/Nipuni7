@@ -27,26 +27,9 @@ My interests lie at the intersection of statistics, machine learning, artificial
 
 Through academic projects and independent learning, I am developing experience across the data science lifecycle, from exploratory analysis and predictive modelling to model evaluation and application development.
 
-```json
-{
-  "name": "Nipuni Theekshana",
-  "discipline": "Data Science",
-  "degree": "BSc (Hons) Data Science",
-  "university": "University of Plymouth, UK",
-  "institution": "NSBM Green University",
-  "academic_stage": "Final Year",
-  "interests": [
-    "Data Analytics",
-    "Machine Learning",
-    "Deep Learning",
-    "Natural Language Processing",
-    "Generative AI",
-    "Intelligent Applications"
-  ],
-  "location": "Sri Lanka",
-  "availability": "Open to internship opportunities"
-}
-```
+<p align="center">
+  <img src="./assets/academic-identity.svg" width="100%" alt="Academic Journey - BSc (Hons) Data Science"/>
+</p>
 
 ---
 
